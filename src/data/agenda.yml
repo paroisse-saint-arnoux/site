@@ -138,6 +138,34 @@ rubriques:
         titre: Dîner des aînés
         heure: 19h00
         lieu: Auberge du Pont du Loup
+      - date: 2026-12-24
+        titre: Veillée de Noël – Messes de la nuit de Noël
+        messe: true
+        programme: |
+          - **Le Rouret** à 16h30 : messe de Noël des familles, au théâtre du Rouret
+          - **Le Bar-sur-Loup** à 17h00
+          - **Roquefort-les-Pins** à 17h00 et à 19h00
+          - **Opio** à 19h30
+          - **Courmes** à 19h30
+          - **Cipières** à 20h00
+          - **Châteauneuf-Grasse** à 23h00
+      - date: 2026-12-25
+        titre: Noël – Messes du jour de Noël
+        messe: true
+        programme: |
+          - **Gréolières** à 10h30
+          - **Le Bar-sur-Loup** à 11h00
+          - **Roquefort-les-Pins** à 11h00
+      - date: 2026-12-31
+        titre: Te Deum
+        heure: 18h30
+        lieu: Le Rouret
+        messe: true
+      - date: 2027-01-01
+        titre: Sainte Marie, Mère de Dieu – Messe du jour de l'an
+        heure: 11h
+        lieu: Roquefort-les-Pins
+        messe: true
       - date: 2027-01-17
         titre: Tradition des catéchumènes
       - date: 2027-02-10
@@ -207,9 +235,8 @@ rubriques:
         messe: true
       - date: 2026-12-24
         titre: Messe de Noël des familles
-        heure: 17h
-        lieu: Le Rouret
-        messe: true
+        heure: 16h30
+        lieu: Théâtre du Rouret
       - date: 2027-01-31
         titre: Messe des familles
         heure: 10h30
